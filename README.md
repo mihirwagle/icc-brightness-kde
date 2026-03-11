@@ -34,7 +34,7 @@ The following NEW packages will be installed:
 
 Fedora:
 ```console
-$ sudo dnf install lcms2-devel
+$ sudo dnf install lcms2-devel colord-kde
 Updating and loading repositories:
 Repositories loaded.
 Package "colord-kde-xx.xx.x-x.xxxx.x86_64" is already installed.
