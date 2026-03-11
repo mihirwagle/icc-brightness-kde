@@ -32,6 +32,20 @@ The following NEW packages will be installed:
 ...
 ```
 
+Fedora:
+```console
+$ sudo dnf install lcms2-devel
+Updating and loading repositories:
+Repositories loaded.
+Package "colord-kde-xx.xx.x-x.xxxx.x86_64" is already installed.
+Package                             Arch      Version                             Repository              Size
+Installing:
+ lcms2-devel                        x86_64    x.xx.x.xxxx                         fedora             xxx.x KiB
+
+Transaction Summary:
+ Installing:         1 package
+```
+
 Build and run the tool to see all options:
 ```console
 $ make
